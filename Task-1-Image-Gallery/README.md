@@ -3,4 +3,4 @@ CodeAlpha Task 1 - Image Gallery Project
 
 Visit my Image Gallery Website:
 
-[Click here to view my Image Gallery](PASTE_TASK_1_LIVE_LINK_HERE)
+[Click here to view my Image Gallery](https://elanthendral2804.github.io/codealpha_tasks/Task-1-Image-Gallery/)
